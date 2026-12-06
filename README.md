@@ -49,7 +49,3 @@ Everything is written to `QRL_OUT` (default `./qrl_out`):
 * `runs/`: checkpoints and training logs
 * `logs/`: run logs
 * `RESULTS_BRIEF.md`: short summary of the run
-
-## License
-
-[To be completed by the authors.]
